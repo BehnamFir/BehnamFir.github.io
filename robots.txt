@@ -1,4 +1,3 @@
 User-agent: *
 Allow: /
-
-Sitemap: https://behnamfirouzi.github.io/sitemap.xml
+Sitemap: https://behnamfir.github.io/sitemap.xml
